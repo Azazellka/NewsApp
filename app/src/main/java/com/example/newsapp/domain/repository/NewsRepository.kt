@@ -15,7 +15,7 @@ interface NewsRepository {
 
     suspend fun updateArticlesForAllSubscription()
 
-    fun getArticlesByTopic(topic: String): Flow<List<Article>>
+    fun getArticlesByTopics(topics: List<String>): Flow<List<Article>>
 
     suspend fun clearAllArticles(topics: List<String>)
 

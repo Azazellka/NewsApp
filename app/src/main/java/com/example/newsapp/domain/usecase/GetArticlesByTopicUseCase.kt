@@ -7,7 +7,7 @@ import kotlinx.coroutines.flow.Flow
 class GetArticlesByTopicUseCase(
     private val  repository: NewsRepository
 ) {
-    operator fun invoke(topic: String): Flow<List<Article>> {
-        return repository.getArticlesByTopic(topic)
+    operator fun invoke(topics: List<String>): Flow<List<Article>> {
+        return repository.getArticlesByTopics(topics)
     }
 }
